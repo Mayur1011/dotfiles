@@ -6,6 +6,8 @@ import = [
 ]
 
 [font]
+
+# normal = {family = "Iosevka Nerd Font", style = "Regular" }
 normal = {family = "GeistMono Nerd Font", style = "Regular" }
 bold = { family = "GeistMono Nerd Font", style = "Bold" }
 italic = { family = "GeistMono Nerd Font", style = "Italic" }
@@ -27,3 +29,8 @@ transparent_background_colors = false
 
 [selection]
 save_to_clipboard = true
+
+[[keyboard.bindings]]
+key = "Return"
+mods = "Shift"
+chars = "\u001B\r"

@@ -57,7 +57,7 @@ tooltip {
 }
 
 #clock {
-  font-weight: bold;
+  color: #ffffff;
 }
 
 #workspaces{
@@ -109,4 +109,8 @@ tooltip {
 
 #battery.charging {
   background-color: @green;
+}
+
+#bluetooth {
+  color: #ffffff;
 }
