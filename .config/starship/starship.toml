@@ -4,15 +4,15 @@ format = """[$custom](dimmed white) $username:$directory $git_branch$git_status|
 palette = "nord"
 
 [palettes.nord]
-color1 = "#ffb4a8"
-color2 = "#561e16"
-color3 = "#d8c2be"
-color4 = "#271d1c"
-color5 = "#561e16"
-color6 = "#1a1110"
-color7 = "#1a1110"
-color8 = "#ffb4a8"
-color9 = "#dec48c"
+color1 = "#ffb691"
+color2 = "#542202"
+color3 = "#d7c2b9"
+color4 = "#271e19"
+color5 = "#542202"
+color6 = "#1a120e"
+color7 = "#1a120e"
+color8 = "#ffb691"
+color9 = "#cfc890"
 
 [custom.time]
 command = 'date +"[%H:%M]"'
@@ -39,5 +39,5 @@ style = "color9"
 
 
 [git_status]
-format = "[$all_status$ahead_behind]($style) "
+format = "[$all_status]($style) "
 style = "color9"
