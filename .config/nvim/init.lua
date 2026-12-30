@@ -30,5 +30,6 @@ require("lazy").setup({
   require("plugins.copilot"),
   require("plugins.copilotchat"),
   require("plugins.tiny-inline-diagnostic"),
-  require("plugins.snipe")
+  require("plugins.snipe"),
+  require("plugins.multicursor")
 })

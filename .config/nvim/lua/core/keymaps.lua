@@ -52,7 +52,7 @@ map('n', '<leader>lw', '<cmd>set wrap!<CR>', { noremap = true, silent = true, de
 map('v', '<', '<gv', { noremap = true, desc = "Stay in indent mode", silent = true })
 map('v', '>', '>gv', { noremap = true, desc = "Stay in indent mode", silent = true })
 
-map('v', 'p', '"_dP', { noremap = true, silent = true, desc = "Keep last yanked when pasting" })
+map('x', 'p', 'P', { noremap = true, silent = true, desc = "Keep last yanked when pasting" })
 
 map("n", "<Esc>", "<cmd>noh<CR>", { noremap = true, silent = true, desc = "general clear highlights" })
 
